@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Cart | Kesarwani Juice & Fruit Plaza</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="index.html" class="brand">
+                Kesarwani
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="menu.html">Our Menu</a></li>
+
+                <li><a href="about.html">About Us</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+                <li>
+                    <a href="cart.html" class="cart-link active">
+                        My Cart <span class="cart-count">0</span>
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CART INTRODUCTION -->
+
+    <section class="intro-section">
+
+        <div class="container">
+
+            <p class="section-label">Your Selection</p>
+
+            <h1 class="section-heading">
+                My Shopping Cart
+            </h1>
+
+            <p class="intro-text">
+                Your favourite drinks are just a few steps away.
+                Review your selection before proceeding to checkout.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CART CONTENT -->
+
+    <section class="cart-section">
+
+        <div class="container">
+
+            <div class="cart-layout">
+
+                <!-- SELECTED PRODUCTS -->
+
+                <div class="cart-items-container">
+
+                    <h2 class="cart-heading">
+                        Cart Items
+                    </h2>
+
+                    <div id="cart-items">
+
+                        <!-- Products will appear here through JavaScript -->
+
+                    </div>
+
+                    <div id="empty-cart" class="empty-cart">
+
+                        <h3>Your cart is empty!</h3>
+
+                        <p>
+                            You haven't added any drinks yet.
+                            Explore our menu and choose your favourites.
+                        </p>
+
+                        <a href="menu.html" class="hero-button">
+                            Explore Menu
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ORDER SUMMARY -->
+
+                <div class="cart-summary">
+
+                    <h2>Order Summary</h2>
+
+                    <div class="summary-row">
+
+                        <span>Subtotal</span>
+
+                        <span id="cart-subtotal">₹0</span>
+
+                    </div>
+
+                    <div class="summary-row">
+
+                        <span>Delivery Charges</span>
+
+                        <span id="delivery-charge">To be confirmed</span>
+
+                    </div>
+
+                    <div class="summary-total">
+
+                        <span>Total</span>
+
+                        <span id="cart-total">₹0</span>
+
+                    </div>
+
+                    <p class="summary-note">
+                        Final delivery charges and order availability
+                        will be confirmed by the shop.
+                    </p>
+
+                    <a href="checkout.html" class="checkout-button" id="checkout-button">
+                        Proceed to Checkout
+                    </a>
+
+                    <a href="menu.html" class="continue-shopping">
+                        Continue Shopping
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div>
+
+                    <h3>Kesarwani Juice & Fruit Plaza</h3>
+
+                    <p>
+                        Refreshing drinks and delicious flavours
+                        for every moment.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h3>Quick Links</h3>
+
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+
+                </div>
+
+                <div>
+
+                    <h3>Explore</h3>
+
+                    <ul>
+                        <li><a href="menu.html#fresh-juices">Fresh Juices</a></li>
+                        <li><a href="menu.html#shakes-coffee">Shakes & Coffee</a></li>
+                        <li><a href="menu.html#mocktails">Mocktails</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                © 2026 Kesarwani Juice & Fruit Plaza. All rights reserved.
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

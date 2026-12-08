@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | Kesarwani Juice & Fruit Plaza</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="index.html" class="brand">Kesarwani</a>
+
+            <button class="menu-toggle" id="menu-toggle">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Our Menu</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html" class="cart-link">My Cart <span class="cart-count">0</span></a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CHECKOUT INTRO -->
+
+    <section class="checkout-intro">
+
+        <p class="checkout-eyebrow">ALMOST THERE</p>
+
+        <h1>Complete Your <span>Order</span></h1>
+
+        <p>
+            Enter your details and choose how you would
+            like to receive your favourite drinks.
+        </p>
+
+    </section>
+
+
+    <!-- CHECKOUT CONTENT -->
+
+    <main class="checkout-main container">
+
+        <div class="checkout-layout">
+
+            <!-- CUSTOMER FORM -->
+
+            <section class="checkout-form-card">
+
+                <div class="checkout-card-heading">
+                    <p class="checkout-card-label">YOUR INFORMATION</p>
+                    <h2>Customer Details</h2>
+                </div>
+
+
+                <div class="checkout-field">
+
+                    <label for="customer-name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="customer-name"
+                        placeholder="Enter your full name">
+
+                </div>
+
+
+                <div class="checkout-field">
+
+                    <label for="customer-mobile">Mobile Number</label>
+
+                    <input
+                        type="tel"
+                        id="customer-mobile"
+                        maxlength="10"
+                        placeholder="Enter your 10-digit mobile number">
+
+                </div>
+
+
+                <!-- DELIVERY OPTION -->
+
+                <div class="checkout-option-section">
+
+                    <h3>How would you like to receive your order?</h3>
+
+                    <label class="checkout-radio">
+                        <input
+                            type="radio"
+                            name="delivery-type"
+                            value="Home Delivery"
+                            id="home-delivery">
+
+                        <span>Home Delivery</span>
+                    </label>
+
+                    <label class="checkout-radio">
+                        <input
+                            type="radio"
+                            name="delivery-type"
+                            value="Self-Pickup"
+                            id="self-pickup">
+
+                        <span>Self-Pickup</span>
+                    </label>
+
+                </div>
+
+
+                <!-- DELIVERY ADDRESS -->
+
+                <div class="checkout-field" id="delivery-address-section">
+
+                    <label for="customer-address">Delivery Address</label>
+
+                    <input
+                        type="text"
+                        id="customer-address"
+                        placeholder="House number, street and area">
+
+                    <p class="checkout-help">
+                        Please provide your complete delivery address.
+                    </p>
+
+                </div>
+
+
+                <!-- PICKUP ADDRESS -->
+
+                <div class="pickup-information" id="pickup-information">
+
+                    <p class="checkout-card-label">PICKUP LOCATION</p>
+
+                    <h3>Kesarwani Juice & Fruit Plaza</h3>
+
+                    <p>
+                        Before Jhalwa Chauraha, Devprayagam Colony,
+                        Jhalwa, Dadanpur, Prayagraj,
+                        Uttar Pradesh 211015.
+                    </p>
+
+                </div>
+
+
+                <!-- PAYMENT -->
+
+                <div class="checkout-option-section">
+
+                    <h3>Payment Preference</h3>
+
+                    <label class="checkout-radio">
+
+                        <input
+                            type="radio"
+                            name="payment-type"
+                            value="UPI Payment">
+
+                        <span>UPI Payment</span>
+
+                    </label>
+
+                    <label class="checkout-radio">
+
+                        <input
+                            type="radio"
+                            name="payment-type"
+                            value="Cash Payment">
+
+                        <span>Cash Payment</span>
+
+                    </label>
+
+                    <p class="checkout-help">
+                        Payment instructions will be confirmed by the shop through WhatsApp.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- ORDER SUMMARY -->
+
+            <aside class="checkout-summary-card">
+
+                <p class="checkout-card-label">YOUR SELECTION</p>
+
+                <h2>Your Order</h2>
+
+                <div id="checkout-items" class="checkout-items">
+
+                    <!-- Cart products appear here -->
+
+                </div>
+
+                <div class="checkout-summary-line">
+                    <span>Subtotal</span>
+                    <span id="checkout-subtotal">₹0</span>
+                </div>
+
+                <div class="checkout-summary-line">
+                    <span>Delivery Charges</span>
+                    <span>To be confirmed</span>
+                </div>
+
+                <div class="checkout-summary-total">
+                    <span>Total</span>
+                    <span id="checkout-total">₹0</span>
+                </div>
+
+                <p class="checkout-summary-note">
+                    The shop will confirm product availability,
+                    final charges and payment instructions.
+                </p>
+
+                <button
+                    type="button"
+                    class="whatsapp-order-button"
+                    id="whatsapp-order-button">
+
+                    Confirm Order on WhatsApp →
+
+                </button>
+
+                <a href="cart.html" class="checkout-back-link">
+                    ← Back to Cart
+                </a>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+
+                    <h3>Kesarwani Juice & Fruit Plaza</h3>
+
+                    <p>Freshness in every sip.</p>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h3>Explore</h3>
+
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="footer-visit">
+
+                    <h3>Visit Us</h3>
+
+                    <p>Jhalwa, Prayagraj, Uttar Pradesh 211015</p>
+
+                    <p>Phone: 9305370790</p>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                © 2026 Kesarwani Juice & Fruit Plaza. All rights reserved.
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
